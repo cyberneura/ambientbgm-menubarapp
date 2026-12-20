@@ -7,6 +7,20 @@ Reload and Quit.
 
 Website: https://www.cyberneura.com/app/ambientbgm-menubar
 
+![Clicking the menu bar icon opens the player, the equalizer is turned on from the menu, and the Bright preset is chosen while the music plays](docs/images/demo.gif)
+
+## What it can do
+
+**[See every feature with screenshots →](docs/features.md)**
+
+- **The player in the menu bar.** One click opens AmbientBGM.com under the icon; there is no window or browser tab
+  to keep open.
+- **Music goes on when it is closed.** The icon changes while music is playing.
+- **Track filter.** Sliders for acoustic to electronic, gentle to loud, and tempo choose what plays.
+- **Equalizer.** Four bands and the presets Flat, Warm, Bright, Soft and Dull.
+- **Pomodoro timer.** Focus and break times with a chime, and the music can stop during the break.
+- **Sleep timer.** 5 minutes to 2 hours, then the music fades out.
+
 The app is a thin WebKit wrapper around the web player. The player itself lives in
 [cyberneura/ambientbgm](https://github.com/cyberneura/ambientbgm).
 
