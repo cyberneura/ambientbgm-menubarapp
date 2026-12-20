@@ -13,8 +13,12 @@ The web player itself lives in that repository.
 ```shell
 scripts/make-app.sh     # dist/AmbientBGMMenubar.app (universal, unsigned)
 scripts/make-dmg.sh     # dist/AmbientBGMMenubar_<version>_universal.dmg
+scripts/local-deploy.sh # signed + notarized .app installed into /Applications
 ```
 
+- `local-deploy.sh` is for the maintainers' Macs: it needs the Cyberneura Developer ID certificate in the login
+  Keychain and a notarytool Keychain profile (`cyberneura-notary` by default; override with `NOTARY_PROFILE` /
+  `SIGN_IDENTITY` / `DEST_DIR`). It does not quit a running copy. `.j-menu.yaml` exposes it as "Local deploy"
 - Do not commit the `.icns`. `make-app.sh` builds it from `resources/AppIcon.png` every time
 - `Info.plist` is produced from `packaging/Info.plist` by replacing `__VERSION__` with `VERSION`
 - **It cannot be built on Linux** (Cocoa / WebKit). Rely on the PR CI test job (macOS) for verification

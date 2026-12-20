@@ -1,0 +1,10 @@
+menu:
+  - title: Build (.app, unsigned)
+    shell: scripts/make-app.sh
+
+  - title: Build (.app + .dmg, unsigned)
+    shell: scripts/make-app.sh && scripts/make-dmg.sh
+
+  - title: Local deploy (/Applications)
+    shell: scripts/local-deploy.sh
+    help: Build, sign, notarize and staple the .app, then install it in /Applications.
